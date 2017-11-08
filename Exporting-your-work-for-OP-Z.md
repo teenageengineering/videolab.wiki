@@ -1,4 +1,4 @@
-Content developed in videolab can be exported for use with OP-Z. Content distributed this way must rely only on scripts included in videolab. If you want to add functionality to videolab feel free to fork the repo (see Contributing to videolab).
+Content developed in videolab can be exported for use with OP-Z. Content distributed this way must rely only on scripts included in videolab. If you want to add functionality to videolab feel free to fork the repo (see [Contributing to videolab](https://github.com/teenageengineering/videolab/wiki/Contributing-to-videolab)).
 
 ### OP-Z
 
