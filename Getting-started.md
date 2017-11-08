@@ -6,4 +6,4 @@
 
 ***
 
-videolab relies on a node-based system called [Klak](https://github.com/keijiro/Klak) for scripting. You can script via code too if you want, but there are some limitations (see Publishing your work).
+videolab relies on a node-based system called [Klak](https://github.com/keijiro/Klak) for scripting. You can script via code too if you want, but there are some limitations (see [Exporting your work for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-your-work-for-OP-Z)).
