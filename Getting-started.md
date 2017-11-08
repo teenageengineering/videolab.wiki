@@ -2,7 +2,7 @@
 
 2. Start a new Unity project.
 
-3. Import videolab Unity Package.
+3. Import [videolab](https://github.com/teenageengineering/videolab/releases/tag/v0.1) package.
 
 ***
 
