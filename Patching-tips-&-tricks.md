@@ -1,2 +1,2 @@
-#### Klak node multi-editing
+### Klak node multi-editing
 While multi-editing is not supported by the Patcher GUI there is a workaround - all nodes are also listed under the Patch object in the Hierarchy panel, selecting them here allows you to edit as many as you want.
