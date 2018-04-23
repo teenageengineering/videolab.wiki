@@ -5,14 +5,12 @@ Visual coding framework for Unity. By Keijiro Takahashi.
 
 [Original repo](https://github.com/keijiro/Klak)
 
-[videolab fork](https://github.com/teenageengineering/Klak) adds a bunch of nodes.
-
 ### MidiJack
 Midi input for Unity. By Keijiro Takahashi.
 
 [Original repo](https://github.com/keijiro/MidiJack)
 
-videolab adds 
+[videolab fork](https://github.com/teenageengineering/MidiJack) adds:
 - midi output
 - midi realtime msg handling
 - endpoint selection
@@ -24,7 +22,12 @@ Midi input nodes for Klak. By Keijiro Takahashi.
 
 [Original repo](https://github.com/keijiro/MidiKlak)
 
-[videolab fork](https://github.com/teenageengineering/MidiKlak) adds midi output nodes, sequencer nodes and endpoint filtering.
+videolab adds
+- midi output nodes
+- sequencer nodes
+- endpoint filtering
+- channel selection inlets
+- videolab input node
 
 ### Kino
 A collection of dynamic image effects from the Kino suite. These can be added to Camera objects and sequenced by your synths to create unusual visuals. By Keijiro Takahashi.
