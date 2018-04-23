@@ -12,7 +12,12 @@ Midi input for Unity. By Keijiro Takahashi.
 
 [Original repo](https://github.com/keijiro/MidiJack)
 
-[videolab fork](https://github.com/teenageengineering/MidiJack) adds midi output, midi realtime, and endpoint selection.
+videolab adds 
+- midi output
+- midi realtime msg handling
+- endpoint selection
+- midimaps 
+- iOS support
 
 ### MidiKlak
 Midi input nodes for Klak. By Keijiro Takahashi.
