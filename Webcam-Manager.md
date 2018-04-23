@@ -1,5 +1,5 @@
 ### Setting up
-Just create an empty game object in your scene and add the Webcam Manager component to it. The inspector will give you a list of input devices to use.
+Create an empty game object in your scene and add the Webcam Manager component to it. The inspector will give you a list of input devices to use.
 
 ### Show camera stream on 3D objects
 1. Create a new Material asset (Assets>Create>Material) and name e.g. "Webcam Material". 
