@@ -40,3 +40,6 @@ Skinner is a collection of special effects that use vertices of an animating ski
 Shadertoy host for Unity.
 
 [Original repo](https://github.com/teenageengineering/Toy)
+
+### Bezier
+Live bezier curves for UI canvas. Fully animatable and Klak patchable.
