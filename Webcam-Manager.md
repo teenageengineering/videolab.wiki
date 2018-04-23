@@ -1,7 +1,7 @@
 ### Setting up
 Just create an empty game object in your scene and add the Webcam Manager component to it. The inspector will give you a list of input devices to use.
 
-### Show camera stream on 3d objects
+### Show camera stream on 3D objects
 1. Create a new Material asset (Assets>Create>Material) and name e.g. "Webcam Material". 
 2. Assign it to the Material property of your Webcam Manager. Now the webcam will render it's frames into the texture of that material.
 3. Drag and drop the Material onto any object you want textured with the video stream. Experiment with different shaders on the material for different effects.
