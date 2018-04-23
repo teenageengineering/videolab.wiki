@@ -44,10 +44,11 @@ Skinner is a collection of special effects that use vertices of an animating ski
 
 [Original repo](https://github.com/keijiro/Skinner)
 
-### Toy
-Shadertoy host for Unity.
-
-[Original repo](https://github.com/teenageengineering/Toy)
+### videolab
+- some image effects
+- Webcam Manager
+- Toy - Shadertoy host for Unity. [Original repo](https://github.com/teenageengineering/Toy)
+- videopak export
 
 ### Bezier
 Live bezier curves for UI canvas. Fully animatable and Klak patchable.
