@@ -1,4 +1,4 @@
-* [Home](https://github.com/teenageengineering/OPZToolkit/wiki)
+* [Home](https://github.com/teenageengineering/videolab/wiki)
 
 * [Usage](https://github.com/teenageengineering/videolab/wiki/videolab-overview)
 
