@@ -10,6 +10,7 @@
 
 * [Controlling a synth](https://github.com/teenageengineering/videolab/wiki/Controlling-a-synth)
   * [Screen UI](https://github.com/teenageengineering/videolab/wiki/Screen-UI)
+  * [Sequencing](https://github.com/teenageengineering/videolab/wiki/Sequencing)
   * [Simulation](https://github.com/teenageengineering/videolab/wiki/Simulation)
 
 * [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)
