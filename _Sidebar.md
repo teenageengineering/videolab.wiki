@@ -1,6 +1,6 @@
 * [Home](https://github.com/teenageengineering/videolab/wiki)
 
-* [Usage](https://github.com/teenageengineering/videolab/wiki/videolab-overview)
+* [Usage](https://github.com/teenageengineering/videolab/wiki/Usage)
   * [Getting started](https://github.com/teenageengineering/videolab/wiki/Getting-started)
   * [MIDI input](https://github.com/teenageengineering/videolab/wiki/MIDI-input)
 
