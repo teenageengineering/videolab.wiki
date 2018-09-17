@@ -1,4 +1,4 @@
-Klak is the visual coding framework at the core of videolab.
+Klak is the visual coding framework at the core of videolab. Instead of writing code to specify how your visuals will react to musical events, you will be wiring up little functional boxes.
 
 ### Samples
 Klak features a number of sample scenes covering 
