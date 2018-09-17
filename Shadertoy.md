@@ -15,5 +15,3 @@ We recommend you use the [Shadertoy](https://www.shadertoy.com/) service to work
 ### Shadertoy license
 
 Make sure you respect the license of any Shadertoy code you use.
-
-Visit the Toy [repo](https://github.com/teenageengineering/Toy) to read more.
