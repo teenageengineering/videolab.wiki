@@ -5,6 +5,7 @@
   * [MIDI input](https://github.com/teenageengineering/videolab/wiki/MIDI-input)
   * [Animation](https://github.com/teenageengineering/videolab/wiki/Animation)
   * [Effects](https://github.com/teenageengineering/videolab/wiki/Effects)
+  * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
   * [Webcam](https://github.com/teenageengineering/videolab/wiki/Webcam)
 
 * [Controlling a synth](https://github.com/teenageengineering/videolab/wiki/Controlling-a-synth)
