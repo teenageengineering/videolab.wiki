@@ -4,6 +4,6 @@
   * [Getting started](https://github.com/teenageengineering/videolab/wiki/Getting-started)
   * [MIDI input](https://github.com/teenageengineering/videolab/wiki/MIDI-input)
 
-* [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-your-work-for-OP-Z)
+* [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)
 
 * [Additional resources](https://github.com/teenageengineering/videolab/wiki/Additional-resources)
