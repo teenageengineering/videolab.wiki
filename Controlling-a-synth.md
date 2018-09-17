@@ -1,0 +1,1 @@
+videolab allows you control MIDI-enabled synths using screen UI, sensor input, dynamics simulation, keyframe animation and events.
