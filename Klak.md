@@ -6,6 +6,6 @@ Klak features a number of sample scenes covering
 * [MIDI](https://github.com/keijiro/MidiKlak/tree/master/Assets/Samples)
 
 ### Original repos
-[Klak](https://github.com/keijiro/Klak)
-[MidiKlak](https://github.com/keijiro/MidiKlak) 
-[MidiJack](https://github.com/teenageengineering/MidiJack)
+* [Klak](https://github.com/keijiro/Klak)
+* [MidiKlak](https://github.com/keijiro/MidiKlak) 
+* [MidiJack](https://github.com/teenageengineering/MidiJack)
