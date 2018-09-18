@@ -8,6 +8,6 @@ If there is no node available to handle your particular need, you can set up the
 
 #### Property out nodes
 
-There is also a group of generic property out nodes.
+There is also a group of generic property out nodes. These make your patch a little easier to understand perhaps.
 
 [![Float out](images/float-out.png)](https://github.com/teenageengineering/videolab/wiki/images/float-out.png)
