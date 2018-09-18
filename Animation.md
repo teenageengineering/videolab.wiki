@@ -1,4 +1,4 @@
-A powerful way to design motion is to use the Unity animation systems. Almost any property on components can be animated using Animator clips or the Timeline feature.
+A powerful way to design motion is to use the Unity animation systems. Almost any property on a component can be animated using Animator clips or the Timeline feature.
 
 In order to play back your animation in time with music, there are two different methods.
 
