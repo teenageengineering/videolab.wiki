@@ -24,4 +24,4 @@ Unity animation clips cant be made to play backwards using the speed property. B
 
 [![Speed multiplyer](images/speed-multiplyer.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/speed-multiplyer.png)
 
-[![Animator float parameter](images/Animator-float-parameter.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/Animator-float-parameter.png)
+[![Animator float parameter](images/animator-float-parameter.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animator-float-parameter.png)
