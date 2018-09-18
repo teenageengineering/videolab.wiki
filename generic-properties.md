@@ -2,7 +2,7 @@ Most Klak nodes have event outlets. These produce void, float, vector, quaternio
 
 #### Hijacking outlets
 
-If there is no node available to handle your particular need, you can set up the events manually - to be sent to an arbitrary Unity component property. Click the little + button at below the relevant list to add an event. Drag the receiving object from the hierarchy into the target box on the event, then select the property or action to handle the event.
+If there is no node available to handle your particular need, you can set up the events manually - to be sent to an arbitrary Unity component property. Click the little + button below the relevant list to add an event. Drag the receiving object from the hierarchy into the target box on the event, then select the property or action to handle the event.
 
 [![Event out](images/event-out.png)](https://github.com/teenageengineering/videolab/wiki/images/event-out.png)
 
