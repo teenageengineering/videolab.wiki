@@ -11,7 +11,7 @@ If you want the very latest version, clone the repo and drag drop everything fro
 
 ### Wiring your first patch
 
-videolab relies on a node-based system called [Klak](https://github.com/keijiro/Klak) for scripting. You can script via code too if you want, but there are some limitations (see [Exporting your work for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-your-work-for-OP-Z)).
+videolab relies on a node-based system called [Klak](https://github.com/keijiro/Klak) for scripting. You can script via code too if you want, but there are some limitations (see [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP-Z)).
 
 1. Add an empty Game Object to your scene.
 
