@@ -7,6 +7,7 @@
   * [Effects](https://github.com/teenageengineering/videolab/wiki/Effects)
   * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
   * [Webcam](https://github.com/teenageengineering/videolab/wiki/Webcam)
+  * [Generic properties](https://github.com/teenageengineering/videolab/wiki/generic-properties)
 
 * [Controlling a synth](https://github.com/teenageengineering/videolab/wiki/Controlling-a-synth)
   * [Screen UI](https://github.com/teenageengineering/videolab/wiki/Screen-UI)
