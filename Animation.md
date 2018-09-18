@@ -4,6 +4,12 @@ In order to play back your animation in time with music, there are two different
 
 ### Step method
 
+In order for animation stepping to work you first need to set the animation speed of your clip to 0.
+
+[![Step animation](images/animation-speed-zero.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animation-speed-zero.png)
+
+Now instead of Unity driving the animation for you, you can manually set the play position. This can be fun in itself for glitchy effects. To push the play position forward incrementally you need to use an Accumulator node. Finally you need a SequencerInput node to sync your animations with music. Wire the step outlet to your accumulator.
+
 [![Step animation](images/step-animation.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/step-animation.png)
 
 The step method relies only on MIDI clock to drive animation, therefore it works with any clock enabled MIDI sequencer. Also it can handle tempo changes without drift. Since MIDI clock has finite resolution in time, you will notice choppy animations at very low tempo.
