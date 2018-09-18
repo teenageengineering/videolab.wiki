@@ -4,7 +4,7 @@
 
 2. Start a new Unity project.
 
-3. Import [videolab](https://github.com/teenageengineering/videolab/releases/tag/v0.1) package. 
+3. Import [videolab](https://github.com/teenageengineering/videolab/releases) package. 
 
 If you want the very latest version, clone the repo and drag drop everything from /Assets into your project.
 **Note**: you need the .meta files too, make sure they are copied.

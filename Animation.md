@@ -4,7 +4,7 @@ In order to play back your animation in time with music, there are two different
 
 ### Step method
 
-![Step animation](images/step-animation.png)
+[![Step animation](images/step-animation.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/step-animation.png)
 
 The step method relies only on MIDI clock to drive animation, therefore it works with any clock enabled MIDI sequencer. Also it can handle tempo changes without drift. Since MIDI clock has finite resolution in time, you will notice choppy animations at very low tempo.
 
@@ -21,3 +21,7 @@ Alternatively you can route speed to the timeScale property on a SystemPropertyO
 ### Negative speed
 
 Unity animation clips cant be made to play backwards using the speed property. But there is a workaround.
+
+[![Speed multiplyer](images/speed-multiplyer.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/speed-multiplyer.png)
+
+[![Animator float parameter](images/animator-float-parameter.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animator-float-parameter.png)
