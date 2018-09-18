@@ -21,3 +21,5 @@ Alternatively you can route speed to the timeScale property on a SystemPropertyO
 ### Negative speed
 
 Unity animation clips cant be made to play backwards using the speed property. But there is a workaround.
+
+![Speed multiplyer](images/speed-multiplyer.png)
