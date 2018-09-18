@@ -4,7 +4,7 @@ In order to play back your animation in time with music, there are two different
 
 ### Stepping
 
-In order for animation stepping to work you first need to set the **Speed** of your **Animator State** to 0.
+In order for animation stepping to work you first need to set the _Speed_ of your **Animator State** to 0.
 
 [![Step animation](images/animation-speed-zero.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animation-speed-zero.png)
 
