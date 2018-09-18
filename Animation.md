@@ -8,7 +8,7 @@ In order for animation stepping to work you first need to set the **Speed** of y
 
 [![Step animation](images/animation-speed-zero.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animation-speed-zero.png)
 
-Now instead of Unity driving the animation for you, use the **Normalized Time** inlet on your **Animator Out** node to manually set the play position. There are many fun uses for this, cranking an animation with a knob for instance. To push the play position forward incrementally you need to use an **Accumulator** node. Finally you need a **Sequencer Input** node to sync your animations with music. Wire the **Step** outlet to your accumulator.
+Now instead of Unity driving the animation for you, use the **Normalized Time** inlet on your **Animator Out** node to manually set the play position. There are many fun uses for this, cranking an animation with a knob for instance. To push the play position forward incrementally you need to use an **Accumulator** node. Finally use a **Sequencer Input** node to sync your animations with music. Wire the **Step** outlet to your accumulator.
 
 [![Step animation](images/step-animation.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/step-animation.png)
 
