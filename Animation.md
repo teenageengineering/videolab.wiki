@@ -28,8 +28,10 @@ Alternatively you can route speed to the **Time Scale** property on a **System P
 
 ### Negative speed
 
-Unity animation clips cannot be made to play backwards using the speed property. But there is a workaround.
+Unity animation clips cannot be made to play backwards using the speed property. But there is a workaround. Add a **Float Parameter** to your **Animator**, and assign it to the **Speed Multiplier** of the relevant **Animator State**.
 
-[![Speed multiplyer](images/speed-multiplyer.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/speed-multiplyer.png)
+[![Speed multiplyer](images/speed-multiplyer.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/speed-multiplier.png)
+
+Now wire your speed into the **Float Parameter** inlet on the **Animator Out**. This patch allows for both positive and negative speeds.
 
 [![Animator float parameter](images/animator-float-parameter.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animator-float-parameter.png)
