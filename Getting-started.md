@@ -21,6 +21,9 @@ videolab relies on a node-based system called [Klak](https://github.com/keijiro/
 
 4. Connect some MIDI-enabled device to your computer and make sure it shows up in the MidiJack window (Window menu > MIDI Jack). Experiment with the MIDI input and output Klak nodes.
 
+### Klak node multi-editing
+While multi-editing is not supported by the Patcher GUI there is a workaround - all nodes are also listed under the Patch object in the Hierarchy panel, selecting them there allows you to edit as many as you want.
+
 ### Samples
 Klak features a number of sample scenes covering 
 * [basics](https://github.com/keijiro/Klak/tree/master/Assets/Samples)
