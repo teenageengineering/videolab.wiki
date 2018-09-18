@@ -28,8 +28,3 @@ While multi-editing is not supported by the Patcher GUI there is a workaround - 
 Klak features a number of sample scenes covering 
 * [basics](https://github.com/keijiro/Klak/tree/master/Assets/Samples)
 * [MIDI](https://github.com/keijiro/MidiKlak/tree/master/Assets/Samples)
-
-### Original repos
-* [Klak](https://github.com/keijiro/Klak)
-* [MidiKlak](https://github.com/keijiro/MidiKlak) 
-* [MidiJack](https://github.com/teenageengineering/MidiJack)
