@@ -4,7 +4,7 @@ In order to play back your animation in time with music, there are two different
 
 ### Stepping
 
-In order for animation stepping to work you first need to set the _Speed_ of your **Animator State** to 0.
+In order for animation stepping to work you first need to set the **Speed** of your **Animator State** to 0.
 
 [![Step animation](images/animation-speed-zero.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animation-speed-zero.png)
 
@@ -16,17 +16,17 @@ The step method relies only on MIDI clock to drive animation, therefore it works
 
 ### Speed modulation
 
-Some MIDI sequencers transmit their current tempo as a CC message. There is also a videolab sysex message for sending current tempo, you can track this value with the VideolabInput Klak node.
+Some MIDI sequencers transmit their current tempo as a CC message. There is also a videolab sysex message for sending current tempo, you can track this value with the **VideolabInput** Klak node.
 
-Tempo is rated at beats per minute, BPM. We recommend you design your animations to have 1 unity of time correspond to 1 beat of music. Then divide the tempo by 60 using a FloatFilter Klak node to get a compatible value.
+Tempo is rated at beats per minute, BPM. We recommend you design your animations to have 1 unity of time correspond to 1 beat of music. Then divide the tempo by 60 using a **FloatFilter** node to get a compatible value.
 
-Once you have a speed rating you can route this to the Normalized Speed inlet on your AnimatorOut nodes. In order for speed modulation to work you first need to set the speed of your animation clip to 1.
+Once you have a speed rating you can route this to the **Normalized Time** inlet on your **AnimatorOut** node. In order for speed modulation to work you first need to set the **Speed** of your **Animator State** to 1.
 
-Alternatively you can route speed to the timeScale property on a SystemPropertyOut node. This will modulate all your animations, particle systems and simulations.
+Alternatively you can route speed to the timeScale property on a **SystemPropertyOut** node. This will modulate all your animations, particle systems and simulations.
 
 ### Negative speed
 
-Unity animation clips cant be made to play backwards using the speed property. But there is a workaround.
+Unity animation clips cannot be made to play backwards using the speed property. But there is a workaround.
 
 [![Speed multiplyer](images/speed-multiplyer.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/speed-multiplyer.png)
 
