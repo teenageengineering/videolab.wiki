@@ -24,7 +24,7 @@ Tempo is rated at beats per minute, BPM. We recommend you design your animations
 
 Once you have a speed rating you can route this to the **Speed** inlet on your **Animator Out** node. In order for speed modulation to work you first need to set the **Speed** of your **Animator State** to 1.
 
-Alternatively you can route speed to the timeScale property on a **System Property Out** node. This will modulate all your animations, particle systems and simulations.
+Alternatively you can route speed to the **Time Scale** property on a **System Property Out** node. This will modulate all your animations, particle systems and simulations.
 
 ### Negative speed
 
