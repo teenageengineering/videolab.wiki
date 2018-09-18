@@ -4,11 +4,11 @@ In order to play back your animation in time with music, there are two different
 
 ### Stepping
 
-In order for animation stepping to work you first need to set the Speed of your Animator State to 0.
+In order for animation stepping to work you first need to set the **Speed** of your **Animator State** to 0.
 
 [![Step animation](images/animation-speed-zero.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/animation-speed-zero.png)
 
-Now instead of Unity driving the animation for you, you can manually set the play position. This can be fun in itself for glitchy effects. To push the play position forward incrementally you need to use an Accumulator node. Finally you need a SequencerInput node to sync your animations with music. Wire the **Step** outlet to your accumulator.
+Now instead of Unity driving the animation for you, you can manually set the play position. This can be fun in itself for glitchy effects. To push the play position forward incrementally you need to use an **Accumulator** node. Finally you need a **SequencerInput** node to sync your animations with music. Wire the **Step** outlet to your accumulator.
 
 [![Step animation](images/step-animation.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/step-animation.png)
 
