@@ -12,7 +12,7 @@ The On and Off outlets send events whenever the tracked CC crosses from < 0.5 to
 ### Note Input
 
 This node responds to MIDI Note On and Note Off messages. You can filter input by MIDI Channel and Note values.
-* Velocity Curve is for mapping the input note velocity to Note On Velocity outlet values.
+* Velocity Curve - for mapping the input note velocity to Note On Velocity outlet values.
 
 There is a special Value outlet which sends events based on some properties (in the node Inspector).
 * Off Value - value sent in response to Note Off messages.
