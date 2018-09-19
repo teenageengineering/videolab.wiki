@@ -2,8 +2,7 @@ MIDI is an ancient protocol used to communicate musical events between electroni
 
 ### Knob Input
 
-This node responds to MIDI control change messages (CC).
-* Knob Number specifies the CC you are interested in.
+This node responds to MIDI Control Change messages (CC). You can filter input by MIDI Channel and Knob Number.
 * Is Relative should be checked if relative change (value delta) messages are expected, e.g. from an endless encoder.
 * Respons Curve is for mapping input values to output values - linear by default.
 * Interpolator is for smoothly reaching a new output value over time.
@@ -12,14 +11,20 @@ The On and Off outlets send events whenever the tracked CC crosses from < 0.5 to
 
 ### Note Input
 
-This node responds to MIDI Note-on and Note-off events.
+This node responds to MIDI Note On and Note Off messages. You can filter input by MIDI Channel and Note values.
+* Velocity Curve is for mapping the input note velocity to Note On Velocity outlet values.
 
-The Value outlet of the Note Input is useful for controlling e.g. scaling of objects. Wire it to the Uniform Scale inlet on a Transform out node.
+There is a special Value outlet which sends events based on the properties
+* Off Value - in response to Note Off messages.
+* On Value * velocity (subject to Velocity Curve) - in response to Note On messages.
+* Interpolator can be used generate a smooth stream of values over time.
 
 ### Sequencer Input
 
+This node responds to System Real Time messages.
+
 ### Videolab Input
 
-This node responds to messages exclusive to videolab. Currently, only the OP-Z app is sending these events to installed videopaks (see [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)). If you want to verify that your patch responds correctly to these events you can use the debug controls in the VideolabInput inspector.
+This node responds to messages exclusive to videolab. Currently, only the OP-Z app is sending these events to installed videopaks (see [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)). If you want to verify that your patch responds correctly to these events you can use the debug controls in the Videolab Input inspector.
 
 ### MIDI source selection
