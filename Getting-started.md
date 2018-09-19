@@ -13,9 +13,9 @@ Note: you need the .meta files too, make sure they are copied.
 
 videolab relies on a node-based system called [Klak](https://github.com/keijiro/Klak) for scripting. You can script via code too if you want, but there are some limitations (see [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)).
 
-1. Add an empty Game Object to your scene.
+1. Add a Patch object to your scene. Right click in the Hierarchy, select Klak>Patch.
 
-2. Add the Patch component and click Open Patcher in the Inspector. This opens the Patcher window, dock it somewhere the suits your editor setup.
+2. Click Open Patcher in the Patch component inspector. This opens the Patcher window, dock it somewhere the suits your editor setup.
 
 3. Right click inside the Patcher window, browse the Create menu for all the nodes that make up Klak. Nodes are patched together by dragging wires from inlets to outlets in the Patcher window. You need to enter Play mode to see your patch run.
 
