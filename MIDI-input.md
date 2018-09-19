@@ -27,7 +27,7 @@ This is useful for directly modulating some numerical property.
 
 ### Sequencer Input
 
-This node responds to System Real Time messages.
+This node responds to System Real Time messages. Start, Continue, Stop and Playing events are self-explanatory. Clock events fire 24 times per quarter-note. Step is a special event useful for driving animation, read more about it under [Animation](https://github.com/teenageengineering/videolab/wiki/animation).
 
 ### Videolab Input
 
