@@ -19,6 +19,10 @@ There is a special Value outlet which sends events based on some properties (in 
 * On Value * velocity (subject to Velocity Curve) - sent in response to Note On messages.
 * Interpolator can be used generate a smooth stream of values over time.
 
+This is useful for directly modulating some numerical property.
+
+[![Note value scale](images/note-value-scale.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/note-value-scale.png)
+
 ### Sequencer Input
 
 This node responds to System Real Time messages.
