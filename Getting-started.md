@@ -13,16 +13,16 @@ If you want the very latest version, clone the repo and drag drop everything fro
 
 videolab relies on a node-based system called [Klak](https://github.com/keijiro/Klak) for scripting. You can script via code too if you want, but there are some limitations (see [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)).
 
-1. Add an empty Game Object to your scene.
+1. Add an empty **Game Object** to your scene.
 
-2. Add the Patch component and click Open Patcher in the inspector. This opens the Patcher window, dock it somewhere the suits your Editor setup.
+2. Add the **Patch** component and click **Open Patcher** in the **Inspector**. This opens the **Patcher** window, dock it somewhere the suits your editor setup.
 
-3. Right click inside the Patcher window, browse the Create menu for all the nodes that make up Klak. Nodes are patched together by dragging wires from inlets to outlets in the Patcher window. You need to enter Play mode to see your patch run.
+3. Right click inside the **Patcher** window, browse the **Create** menu for all the nodes that make up Klak. Nodes are patched together by dragging wires from inlets to outlets in the **Patcher** window. You need to enter **Play** mode to see your patch run.
 
-4. Connect some MIDI-enabled device to your computer and make sure it shows up in the MidiJack window (Window menu > MIDI Jack). Experiment with the MIDI input and output Klak nodes.
+4. Connect some MIDI-enabled device to your computer and make sure it shows up in the **Midi Jack** window (Window menu > MIDI Jack). Experiment with the MIDI input and output Klak nodes.
 
 ### Klak node multi-editing
-While multi-editing is not supported by the Patcher GUI there is a workaround - all nodes are also listed under the Patch object in the Hierarchy panel, selecting them there allows you to edit as many as you want.
+While multi-editing is not supported by the Patcher GUI there is a workaround - all nodes are also listed under the **Patch** object in the **Hierarchy panel**, selecting them there allows you to edit as many as you want.
 
 ### Samples
 Klak features a number of sample scenes covering 
