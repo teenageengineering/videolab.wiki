@@ -1,5 +1,7 @@
 A powerful way to design motion is to use the Unity animation systems. Almost any property on a component can be animated using Animator clips or the Timeline feature.
 
+The simplest way to add animation to an object is to use the Animation window - dock it somewhere that makes sense for your editor setup. Select the object you want to animate and click Create in the Animation window. Use the Animator Out node to control the Animator via Klak.
+
 In order to play back your animation in time with music, there are two different methods.
 
 ### Stepping
