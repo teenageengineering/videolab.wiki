@@ -21,6 +21,11 @@ videolab relies on a node-based system called [Klak](https://github.com/keijiro/
 
 4. Connect some MIDI-enabled device to your computer and make sure it shows up in the Midi Jack window (Window menu > MIDI Jack). Experiment with the MIDI input and output Klak nodes.
 
+### Organising your patch
+Be sure to name the nodes you add, otherwise your patch will quickly become impossible to read. 
+
+Also break complex patches up into multiple smaller patches. A super-patch can be used to enable and disable sub-patches using the Active Status Out node.
+
 ### Klak node multi-editing
 While multi-editing is not supported by the Patcher GUI there is a workaround - all nodes are also listed under the Patch object in the Hierarchy panel, selecting them there allows you to edit as many as you want.
 
