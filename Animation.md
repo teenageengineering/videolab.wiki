@@ -28,7 +28,7 @@ Alternatively you can route speed to the Time Scale property on a System Propert
 
 ### Negative speed
 
-Unity animation clips cannot be made to play backwards using the speed property. But there is a workaround. Add a Float Parameter to your Animator, and assign it to the Speed Multiplier of the relevant Animator State.
+Unity Animator States cannot be made to play backwards using the Speed property. But there is a workaround. Add a Float Parameter to your Animator, and assign it to the Speed Multiplier of the relevant Animator State.
 
 [![Speed multiplier](images/speed-multiplier.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/speed-multiplier.png)
 
