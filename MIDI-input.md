@@ -7,6 +7,8 @@ This node responds to MIDI Control Change messages (CC). You can filter input by
 * Respons Curve - for mapping input values to output values - linear by default.
 * Interpolator - for smoothly reaching a new output value over time.
 
+[![Knob rotation](images/knob-rotation.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/knob-rotation.png)
+
 The On and Off outlets send events whenever the tracked CC crosses from < 0.5 to >= 0.5 and vice versa.
 
 ### Note Input
