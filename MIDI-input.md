@@ -34,3 +34,5 @@ This node responds to System Real Time messages. Start, Continue, Stop and Playi
 This node responds to messages exclusive to videolab. Currently, only the OP-Z app is sending these events to installed videopaks (see [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)). If you want to verify that your patch responds correctly to these events you can use the debug controls in the Videolab Input inspector.
 
 ### MIDI source selection
+
+You can limit a Knob Input, Note Input, Sequencer Input or Videolab Input node to only listen to a specific MIDI device. Create an empty Game Object in the Hierarchy and add a Midi Source component to it.
