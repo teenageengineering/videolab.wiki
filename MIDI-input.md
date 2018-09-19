@@ -3,9 +3,9 @@ MIDI is an ancient protocol used to communicate musical events between electroni
 ### Knob Input
 
 This node responds to MIDI Control Change messages (CC). You can filter input by MIDI Channel and Knob Number.
-* Is Relative should be checked if relative change (value delta) messages are expected, e.g. from an endless encoder.
-* Respons Curve is for mapping input values to output values - linear by default.
-* Interpolator is for smoothly reaching a new output value over time.
+* Is Relative - should be checked if relative change (value delta) messages are expected, e.g. from an endless encoder.
+* Respons Curve - for mapping input values to output values - linear by default.
+* Interpolator - for smoothly reaching a new output value over time.
 
 The On and Off outlets send events whenever the tracked CC crosses from < 0.5 to >= 0.5 and vice versa.
 
@@ -15,9 +15,9 @@ This node responds to MIDI Note On and Note Off messages. You can filter input b
 * Velocity Curve is for mapping the input note velocity to Note On Velocity outlet values.
 
 There is a special Value outlet which sends events based on some properties (in the node Inspector).
-* Off Value - sent in response to Note Off messages.
-* On Value * velocity (subject to Velocity Curve) - sent in response to Note On messages.
-* Interpolator can be used generate a smooth stream of values over time.
+* Off Value - value sent in response to Note Off messages.
+* On Value - value multiplied by velocity (subject to Velocity Curve) sent in response to Note On messages.
+* Interpolator - can be used generate a smooth stream of values over time.
 
 This is useful for directly modulating some numerical property.
 
