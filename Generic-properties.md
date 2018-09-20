@@ -1,4 +1,4 @@
-Most Klak nodes have event outlets. These produce void, float, vector, quaternion or color events. Normally outlets are wired to inlets on other nodes and events are handled automatically. 
+Most Klak nodes have event outlets. These produce Void, Float, Vector, Quaternion or Color events. Normally outlets are wired to inlets on other nodes and events are handled automatically. 
 
 #### Hijacking outlets
 
