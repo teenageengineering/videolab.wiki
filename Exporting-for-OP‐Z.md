@@ -21,4 +21,6 @@ Then click Build Videopaks in the Assets menu and select output directory in the
 ### Importing videopaks in OP-Z app for iOS
 Open iTunes on your computer. Connect your iOS device and click the minuscule button next to the Music dropdown in the top left.
 
-Now click File Sharing and selected OP-Z in the list of apps. Drag and drop you exported videopaks into the videopaks folder under OP-Z Documents. You can also drag the /videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
+Now click File Sharing and selected OP-Z in the list of apps. Drag and drop you exported videopaks into the videopaks folder under OP-Z Documents. You can also drag the videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
+
+### Importing videopaks in OP-Z app for Mac
