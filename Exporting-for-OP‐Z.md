@@ -10,7 +10,7 @@ Currently you need to use Unity 5.6 to develop content for OP-Z. Multiple versio
 Content exported for OP-Z can rely only on scripts included in videolab. If you want to add functionality to videolab feel free to fork the repo (see [Contributing to videolab](https://github.com/teenageengineering/videolab/wiki/Contributing-to-videolab)).
 
 ### Exporting videopaks
-A videopak is a folders containing the necessary assets to load your scene on all platforms supported by OP-Z - iOS and Mac currently.
+A videopak is a folder containing the necessary assets to load your scene on all platforms supported by OP-Z - iOS and Mac currently.
 
 First you need to set a bundle name to the scene you want to export. You can do this on multiple scenes in the same project if you want.
 
@@ -21,6 +21,6 @@ Then click Build Videopaks in the Assets menu and select output directory in the
 ### Importing videopaks in OP-Z app for iOS
 Open iTunes on your computer. Connect your iOS device and click the minuscule button next to the Music dropdown in the top left.
 
-Now click File Sharing and selected OP-Z in the list of apps. Drag and drop you exported videopaks into the videopaks folder under OP-Z Documents. You can also drag the videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
+Now click File Sharing and select OP-Z in the list of apps. Drag and drop your exported videopaks into the videopaks folder under OP-Z Documents. You can also drag the videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
 
 ### Importing videopaks in OP-Z app for Mac
