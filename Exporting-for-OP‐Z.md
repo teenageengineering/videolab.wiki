@@ -23,4 +23,5 @@ Open iTunes on your computer. Connect your iOS device and click the minuscule bu
 
 Now click File Sharing and select OP-Z in the list of apps. Drag and drop your exported videopaks into the videopaks folder under OP-Z Documents. You can also drag the videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
 
-### Importing videopaks in OP-Z app for Mac
+### Loading your videopak in OP-Z app
+Visit Motion from the main menu (tap screen icon in bottom right corner to access the menu). When you are in Motion, tap anywhere to show the list of available videopaks. Your pak should be in the list.
