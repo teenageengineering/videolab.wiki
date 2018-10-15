@@ -1,6 +1,4 @@
-videolab includes [Toy](https://github.com/teenageengineering/Toy), a Shadertoy host for Unity.
-
-### How-to
+### Shadertoy host for Unity
 
 1. Write a Shadertoy shader or find one you like on [Shadertoy](https://www.shadertoy.com/).
 
@@ -15,3 +13,42 @@ We recommend you use the [Shadertoy](https://www.shadertoy.com/) service to work
 ### Shadertoy license
 
 Make sure you respect the license of any Shadertoy code you use.
+
+### Limitations
+Toy converts Shadertoy GLSL source code to ShaderLab/cg, and injects the standard Shadertoy uniforms. Some things to note:
+* shader code conversion is naïve
+* no multi pass shadertoys
+* no audio rendering
+
+Below are listed some constructs that cannot be converted automatically. Edit the GLSL text file and re-assign.
+
+#### Nested matrix multiplication
+```glsl
+mat3 M = N * (P * Q);
+```
+replace with 
+```glsl
+mat3 TMP = P * Q;
+mat3 M = N * TMP;
+```
+
+#### Shorthand ivec and bvec initializers
+The converter cannot tell whether argument is a scalar or another vec
+```glsl
+bvec2 bv = bvec2(b);
+ivec2 iv = ivec2(i);
+```
+replace with 
+```glsl
+bvec2 bv = bvec2(b, b);
+ivec2 iv = ivec2(i, i);
+```
+
+#### cg is more picky than glsl about vector initialization
+Avoid using initializers that mix argument types, use e.g.
+```glsl
+float s = 1.0;
+vec2 v2 = vec2(s, s);
+vec3 v3 = vec3(v2, s);
+vec4 v4 = vec4(s);
+```
