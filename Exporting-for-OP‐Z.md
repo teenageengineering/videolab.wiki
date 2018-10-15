@@ -12,7 +12,7 @@ Content exported for OP-Z can rely only on scripts included in videolab. If you 
 ### Exporting videopaks
 A videopak is a folder containing the necessary assets to load your scene on all platforms supported by OP-Z - iOS and Mac currently.
 
-First you need to set a bundle name to the scene you want to export. You can do this on multiple scenes in the same project if you want.
+First you need to set an asset bundle name to the scene you want to export. You can do this on multiple scenes in the same project if you want. DO NOT set the asset bundle name on any other assets.
 
 [![Asset Bundle Name](images/asset-bundle-name.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/asset-bundle-name.png)
 
