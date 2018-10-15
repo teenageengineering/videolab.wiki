@@ -4,7 +4,7 @@ MIDI is an ancient protocol used to communicate musical events between electroni
 
 This node responds to MIDI Control Change messages (CC). You can filter input by MIDI Channel and Knob Number.
 * Is Relative - should be checked if relative change (value delta) messages are expected, e.g. from an endless encoder.
-* Respons Curve - for mapping input values to output values - linear by default.
+* Response Curve - for mapping input values to output values - linear by default.
 * Interpolator - for smoothly reaching a new output value over time.
 
 [![Knob rotation](images/knob-rotation.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/knob-rotation.png)
