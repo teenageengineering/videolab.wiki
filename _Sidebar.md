@@ -8,7 +8,7 @@
 
 * Visual effects
   * [Image effects](https://github.com/teenageengineering/videolab/wiki/Image-effects)
-  * Kvant
+  * [Kvant](https://github.com/teenageengineering/videolab/wiki/Kvant)
   * Skinner
   * Bezier
   * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
