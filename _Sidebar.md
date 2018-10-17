@@ -14,7 +14,7 @@
   * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
 
 * Controlling a synth
-  * [MIDI input](https://github.com/teenageengineering/videolab/wiki/MIDI-output)
+  * [MIDI output](https://github.com/teenageengineering/videolab/wiki/MIDI-output)
   * [Screen UI](https://github.com/teenageengineering/videolab/wiki/Screen-UI)
   * [Automation](https://github.com/teenageengineering/videolab/wiki/Automation)
   * [Simulation](https://github.com/teenageengineering/videolab/wiki/Simulation)
