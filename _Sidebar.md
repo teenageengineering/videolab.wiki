@@ -7,7 +7,7 @@
   * [Generic properties](https://github.com/teenageengineering/videolab/wiki/generic-properties)
 
 * Visual effects
-  * Image effects
+  * [Image effects](https://github.com/teenageengineering/videolab/wiki/Image-effects)
   * Kvant
   * Skinner
   * Bezier
