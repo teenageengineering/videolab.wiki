@@ -19,7 +19,7 @@ videolab relies on a node-based system called [Klak](https://github.com/keijiro/
 
 3. Right click inside the Patcher window, browse the Create menu for all the nodes that make up Klak. Nodes are patched together by dragging wires from inlets to outlets in the Patcher window. You need to enter Play mode to see your patch run.
 
-4. Connect some MIDI-enabled device to your computer and make sure it shows up in the Midi Jack window (Window menu > MIDI Jack). Experiment with the MIDI input and output Klak nodes.
+4. Connect some MIDI-enabled device to your computer and make sure it shows up in the Midi Jack window (Window > MIDI Jack). Experiment with the MIDI input and output Klak nodes.
 
 ### Organising your patch
 Be sure to name the nodes you add, otherwise your patch will quickly become impossible to read. 
