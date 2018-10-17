@@ -9,6 +9,6 @@ Browse the Kino repos on [github](https://github.com/keijiro?utf8=%E2%9C%93&tab=
 videolab adds a few image effects of its own. These can be found under Components > Image Effects.
 
 ### Controlling image effects
-Experiment with the properties exposed in the component inspectors. Most of them can be animated using the Unity animation system, or through via [Klak](https://github.com/teenageengineering/videolab/wiki/generic-properties).
+Experiment with the properties exposed in the component inspectors. Most of them can be animated using the Unity animation system, or scripted with [Klak](https://github.com/teenageengineering/videolab/wiki/generic-properties).
 
 Note that image effects are applied in the order they appear in the inspector - top to bottom.
