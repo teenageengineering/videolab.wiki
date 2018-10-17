@@ -27,7 +27,7 @@ Be sure to name the nodes you add, otherwise your patch will quickly become impo
 Also break complex patches up into multiple smaller patches. A super-patch can be used to enable and disable sub-patches using the Active Status Out node.
 
 ### Klak node multi-editing
-While multi-editing is not supported by the Patcher GUI there is a workaround - all nodes are also listed under the Patch object in the Hierarchy panel, selecting them there allows you to edit as many as you want.
+While multi-editing is not supported by the Patcher GUI there is a workaround. All nodes are also listed under the Patch object in the Hierarchy panel and selecting them there allows you to edit as many as you want.
 
 ### Samples
 Klak features a number of sample scenes covering the [basics](https://github.com/keijiro/Klak/tree/master/Assets/Samples) of [MIDI](https://github.com/keijiro/MidiKlak/tree/master/Assets/Samples).
