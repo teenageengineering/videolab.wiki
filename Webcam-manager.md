@@ -10,3 +10,6 @@ Create an empty game object in your scene and add the Webcam Manager component t
 1. Create a Raw Image object (GameObject>UI>Raw Image) and name it e.g. "Webcam Image", a Canvas will be created for you if necessary.
 2. Add a Aspect Ratio Fitter component to your Webcam Image object, set Aspect Mode to e.g. Envelope Parent.
 3. Assign your Webcam Image object to the Raw Image and Aspect Ratio Fitter properties of you Webcam Manager.
+
+### Controlling the webcam manger
+Experiment with the properties exposed in the component inspectors. Most of them can be animated using the Unity animation system, or scripted with [Klak](https://github.com/teenageengineering/videolab/wiki/generic-properties).
