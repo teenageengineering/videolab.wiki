@@ -9,4 +9,4 @@ Skinner is a suite of effects that produce GPU accelerated particle effects base
 Visit the Skinner repo on github for more info.
 
 ### Controlling scene effects
-You can tweak the properties of the Kvant effects in their respective inspector. Or by controlling them via [Klak](https://github.com/teenageengineering/videolab/wiki/generic-properties).
+You can tweak the properties of the Kvant and Skinner effects in the respective component inspectors. Or by controlling them via [Klak](https://github.com/teenageengineering/videolab/wiki/generic-properties).
