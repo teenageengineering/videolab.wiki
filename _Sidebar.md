@@ -10,7 +10,7 @@
   * [Image effects](https://github.com/teenageengineering/videolab/wiki/Image-effects)
   * [Scene effects](https://github.com/teenageengineering/videolab/wiki/Scene-effects)
   * [Bezier shapes](https://github.com/teenageengineering/videolab/wiki/Bezier-shapes)
-  * [Webcam](https://github.com/teenageengineering/videolab/wiki/Webcam)
+  * [Webcam manager](https://github.com/teenageengineering/videolab/wiki/Webcam-manager)
   * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
 
 * Controlling a synth
