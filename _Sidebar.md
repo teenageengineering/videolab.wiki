@@ -9,7 +9,7 @@
 * Visual effects
   * [Image effects](https://github.com/teenageengineering/videolab/wiki/Image-effects)
   * [Scene effects](https://github.com/teenageengineering/videolab/wiki/Scene-effects)
-  * Bezier
+  * [Bezier shapes](https://github.com/teenageengineering/videolab/wiki/Bezier-shapes)
   * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
   * [Webcam](https://github.com/teenageengineering/videolab/wiki/Webcam)
 
