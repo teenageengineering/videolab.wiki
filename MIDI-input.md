@@ -1,4 +1,4 @@
-MIDI is an ancient protocol used to communicate musical events between electronic instruments. The MIDI input nodes respond to all midi sources by default. If you want input from a specific source see MIDI source selection below.
+MIDI is an ancient protocol used to communicate musical events between electronic instruments. The MIDI input nodes respond to all midi sources by default. If you want input from a specific source see the MIDI source selection below.
 
 ### Knob Input
 
