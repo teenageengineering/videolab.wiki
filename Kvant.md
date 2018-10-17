@@ -1,0 +1,3 @@
+Kvant is a suite of GPU accelerated particle and geometry effects for Unity. Create an empty game object and place it where you want the effect to have it's center. With your empty object selected go to Component > Kvant and explore the various effects there.
+
+Browse the Kvant repos on [github](https://github.com/keijiro?utf8=%E2%9C%93&tab=repositories&q=Kvant&type=&language=) for examples. Note that not all of them are included in videolab.
