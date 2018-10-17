@@ -14,9 +14,10 @@
   * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
 
 * Controlling a synth
-  * Screen UI
-  * Sequencing
-  * Simulation
+  * [MIDI input](https://github.com/teenageengineering/videolab/wiki/MIDI-output)
+  * [Screen UI](https://github.com/teenageengineering/videolab/wiki/Screen-UI)
+  * [Automation](https://github.com/teenageengineering/videolab/wiki/Automation)
+  * [Simulation](https://github.com/teenageengineering/videolab/wiki/Simulation)
 
 * [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)
 
