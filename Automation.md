@@ -16,6 +16,6 @@ You can also use the Animation window to issue MIDI note and sequencer events. L
 
 Add a Sequencer Out node to your Klak patch. Like before, select the Sequencer Out object in the Hierarchy (again selecting in the Patcher will not work). Click Create in the Animation window, but this time lets add an Animation Event instead working with keyframes. Select the Animation Event on the timeline (it turns blue when selected). In the Animation Event Inspector you can select the Sequencer Out event you want to trigger.
 
-### Float Animation Node
+### Float Animation node
 Sometimes you want a more light-weight automation setup. Use the Float Animation Klak node to set up simple curve-based automation.
 
