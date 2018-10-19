@@ -24,4 +24,4 @@ Now add a few more nodes like this:
 
 Assign your Fader object to the Trigger Rect property on the Drag Event Input node. Make sure Relative is unchecked and that Range matches the height of your Fader. 
 
-Now set the Knob Out node Knob Number to match the Knob Input node. Press play and marvel at your new MIDI.
+Now set the Knob Out node Knob Number to match the Knob Input node. Press play and marvel at your new MIDI controller.
