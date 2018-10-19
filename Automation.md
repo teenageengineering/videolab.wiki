@@ -11,7 +11,7 @@ In the Animation window click Add Property and find the Float Value property. No
 
 Press play to hear the animation curves modulate your synth over MIDI. You can even scrub the animation play position in the Animation window to manually control the playback of you animation curves.
 
-You can control the playback of animators using the Animator Out node, read [Animation](https://github.com/teenageengineering/videolab/wiki/animation) for more info.
+You can control the playback of animators using the Animator Out node, check [Animation](https://github.com/teenageengineering/videolab/wiki/animation) for more info.
 
 ### Animation events
 You can also use the Animation window to issue MIDI note and sequencer events. Let's add some animation events to start and stop a MIDI sequencer.
