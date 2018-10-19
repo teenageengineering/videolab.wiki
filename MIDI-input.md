@@ -15,7 +15,7 @@ The On and Off outlets send events whenever the tracked CC crosses from < 0.5 to
 
 ### Note Input
 
-This node responds to MIDI Note On and Note Off messages. Note that the Note Input generates velocity values in the range [0, 1], where 1 corresponds to a MIDI input value of 127.
+This node responds to MIDI Note On and Note Off messages. Note that the Note Input generates velocity values in the range [0, 1], where 1 corresponds to a MIDI velocity value of 127.
 
 You can filter input by MIDI Channel and Note values.
 * Velocity Curve - for mapping the input note velocity to output velocity.
