@@ -1,4 +1,4 @@
-You can use the Unity animation systems to control parameters on your MIDI enabled devices. Let's build an LFO. Connect a MIDI enabled sound generator like the OP-Z, so you can here the effects of the LFO.
+You can use the Unity animation systems to control parameters on your MIDI enabled devices. Let's build an LFO. Connect a MIDI enabled sound generator like the OP-Z, so you can hear the effects of the LFO.
 
 ### Animator
 Create a Klak patch like this:
