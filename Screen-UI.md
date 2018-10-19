@@ -15,7 +15,7 @@ Add a Klak patch to your scene (GameObject > Klak > Patch). Open the patcher and
 
 Make sure you match the Base Vector Y value to the height of your Fader. Assign the Fill object to the Target Transform property on your Transform Out node.
 
-Now set you Knob Input node Knob Number to whatever MIDI control change you want to monitor. Press play and watch as your fader tracks your MIDI controller.
+Now set your Knob Input node Knob Number to whatever MIDI control change you want to monitor. Press play and watch as your fader tracks your MIDI controller.
 
 ### Control a knob
 
