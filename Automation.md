@@ -7,7 +7,7 @@ Create a Klak patch like this:
 
 Open the Unity Animation window, and dock it somewhere that fits your Editor setup. Select the Float Value object in the Hierarchy (selecting in the Patcher will not work). Click Create in the Animation window and follow the instructions to create the needed assets.
 
-In the Animation window click Add Property and find the Float Value property. Now experiment with the animation window features to create some interesting value changes over time - the Curves view is particularly fun.
+In the Animation window click Add Property and find the Float Value property. Now experiment with the Animation window features to create some interesting value changes over time - the Curves view is particularly fun.
 
 Press play to hear your animation curves modulate your synth over MIDI. You can even scrub the animation play position in the Animation window to manually control the playback of you animation curves.
 
