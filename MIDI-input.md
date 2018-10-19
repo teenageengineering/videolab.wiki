@@ -2,7 +2,9 @@ MIDI is an ancient protocol used to communicate musical events between electroni
 
 ### Knob Input
 
-This node responds to MIDI Control Change messages (CC). You can filter input by MIDI Channel and Knob Number.
+This node responds to MIDI Control Change messages (CC). Note that the Knob Input generates output values in the range [0, 1], where 1 corresponds to a MIDI CC input value of 127.
+
+You can filter input by MIDI Channel and Knob Number.
 * Is Relative - should be checked if relative change (value delta) messages are expected, e.g. from an endless encoder.
 * Response Curve - for mapping input values to output values - linear by default.
 * Interpolator - for smoothly reaching a new output value over time.
@@ -13,7 +15,9 @@ The On and Off outlets send events whenever the tracked CC crosses from < 0.5 to
 
 ### Note Input
 
-This node responds to MIDI Note On and Note Off messages. You can filter input by MIDI Channel and Note values.
+This node responds to MIDI Note On and Note Off messages. Note that the Note Input generates velocity values in the range [0, 1], where 1 corresponds to a MIDI velocity value of 127.
+
+You can filter input by MIDI Channel and Note values.
 * Velocity Curve - for mapping the input note velocity to output velocity.
 
 There is a special Value outlet which sends events based on some properties (in the node Inspector).
@@ -38,3 +42,7 @@ This node responds to messages exclusive to videolab. Currently, only the OP-Z a
 You can limit a Knob Input, Note Input, Sequencer Input or Videolab Input node to a specific MIDI device. Create a Midi Source object by right-clicking in the Hierarchy and selecting MIDI Jack > MIDI Source.
 
 Select the device you want from the Endpoint dropdown in the MIDI Source inspector. There are some additional settings that might come in handy.
+
+### Virtual MIDI on Mac
+
+You can easily setup Inter-Application MIDI Communication by enabling a IAC Driver in the Audio MIDI Setup. Once the driver is enabled you can configure a MIDI sequencer such as Ableton Live to send MIDI to it. videolab will automatically detect and start receiving on the IAC Driver.
