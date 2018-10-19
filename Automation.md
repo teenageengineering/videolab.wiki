@@ -10,6 +10,13 @@ Open the Unity Animation window, and dock it somewhere that fits your Editor set
 
 [![Float value](images/create-animation.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/create-animation.png)
 
+In the Animation window click Add Property and find the Float Value property. Now experiment with the animation window features to create some interesting value changes over time - the Curves view is particularly fun.
+
+Press play to hear your animation curves modulate your synth over MIDI. You can even scrub the animation play position in the Animation window to manually control the playback of you animation curves.
+
+### Animation events
+You can also use the Animation window to issue Note and Sequencer events.
+
 ### Float Animation Node
 Sometimes you want a more light-weight automation setup. Use the Float Animation Klak node to set up simple curve-based automation.
 
