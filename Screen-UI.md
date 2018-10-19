@@ -1,4 +1,4 @@
-You can design custom graphical user interfaces for your MIDI gear. Let's make a basic fader control. For this to make sense you need to connect a device with both MIDI output and MIDI input.
+You can design custom graphical user interfaces for your MIDI gear. Let's make a basic fader control. For this to make sense you need to connect a device with both MIDI output and MIDI input such as the OP-Z.
 
 ### Draw a meter
 1. Add an Image to your scene (GameObject > UI > Image), name it "Fader". Edit the size and color to fit your scene.
