@@ -44,4 +44,5 @@ You can limit a Knob Input, Note Input, Sequencer Input or Videolab Input node t
 Select the device you want from the Endpoint dropdown in the MIDI Source inspector. There are some additional settings that might come in handy.
 
 ### Virtual MIDI on Mac
+
 You can easily setup Inter-Application MIDI Communication by enabling a IAC Driver in the Audio MIDI Setup. Once the driver is enabled you can configure a MIDI sequencer such as Ableton Live to send MIDI to it. videolab will automatically detect and start receiving on the IAC Driver.
