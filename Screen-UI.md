@@ -11,7 +11,7 @@ You can design custom graphical user interfaces for your MIDI gear. Let's make a
 ### Show a knob value
 Add a Klak patch to your scene (GameObject > Klak > Patch). Open the patcher and wire the following patch:
 
-[![Fader](images/fader-input.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/fader-input.png)
+[![Fader Input](images/fader-input.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/fader-input.png)
 
 Make sure you match the Base Vector Y value to the height of your Fader. Assign the Fill object to the Target Transform property on your Transform Out node.
 
@@ -20,7 +20,7 @@ Now set your Knob Input node Knob Number to whatever MIDI CC you want to monitor
 ### Control a knob
 Now add a few more nodes like this:
 
-[![Fader](images/fader-output.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/fader-output.png)
+[![Fader Output](images/fader-output.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/fader-output.png)
 
 Assign your Fader object to the Trigger Rect property on the Drag Event Input node. Make sure Relative is unchecked and that Range matches the height of your Fader. 
 
