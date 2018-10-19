@@ -9,7 +9,7 @@ Open the Unity Animation window, and dock it somewhere that fits your Editor set
 
 In the Animation window click Add Property and find the Float Value property. Now experiment with the Animation window features to create some interesting value changes over time - the Curves view is particularly fun.
 
-Press play to hear your animation curves modulate your synth over MIDI. You can even scrub the animation play position in the Animation window to manually control the playback of you animation curves.
+Press play to hear the animation curves modulate your synth over MIDI. You can even scrub the animation play position in the Animation window to manually control the playback of you animation curves.
 
 ### Animation events
 You can also use the Animation window to issue MIDI note and sequencer events. Let's add some animation events to start and stop a MIDI sequencer.
