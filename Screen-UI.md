@@ -7,4 +7,4 @@ asd
 3. Add a Rect Mask to the Fader.
 4. Move the Fill object so it is just below the Fader.
 
-[![Knob rotation](fader-step-1.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/fader-step-1.png)
+[![Fader](images/fader-step-1.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/fader-step-1.png)
