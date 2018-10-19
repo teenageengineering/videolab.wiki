@@ -14,7 +14,7 @@ Press play to hear the animation curves modulate your synth over MIDI. You can e
 ### Animation events
 You can also use the Animation window to issue MIDI note and sequencer events. Let's add some animation events to start and stop a MIDI sequencer.
 
-Add a Sequencer Out node to your Klak patch. Like before, select the Sequencer Out object in the Hierarchy (again selecting in the Patcher will not work). Click Create in the Animation window, but this time lets add an Animation Event instead a keyframe property animation. Add an animation event and select it in the timeline view (it turns blue when selected). In the Animation Event Inspector you can select the Sequencer Out event you want to trigger.
+Add a Sequencer Out node to your Klak patch. Like before, select the Sequencer Out object in the Hierarchy (again selecting in the Patcher will not work). Click Create in the Animation window, but this time lets add an Animation Event instead working with keyframes. Add an animation event and select it in the timeline view (it turns blue when selected). In the Animation Event Inspector you can select the Sequencer Out event you want to trigger.
 
 ### Float Animation Node
 Sometimes you want a more light-weight automation setup. Use the Float Animation Klak node to set up simple curve-based automation.
