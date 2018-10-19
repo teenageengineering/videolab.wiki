@@ -13,7 +13,7 @@ Add a Klak patch to your scene (GameObject > Klak > Patch). Open the patcher and
 
 [![Fader](images/fader-input.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/fader-input.png)
 
-Make sure you match the Base Vector Y value to the height of your Fader. Assign the Fader object to the Target Transform property on your Transform Out node.
+Make sure you match the Base Vector Y value to the height of your Fader. Assign the Fill object to the Target Transform property on your Transform Out node.
 
 Now set you Knob Input node Knob Number to whatever MIDI control change you want to monitor. Press play and watch as your fader tracks your MIDI controller.
 
