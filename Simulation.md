@@ -13,3 +13,5 @@ Unity features a dynamics simulation system. Just attach a Rigidbody component t
 To influence the dynamics simulation with a Klak patch use the Rigidbody Out node.
 
 ### Transform Input
+
+Use the Transform Input node to track changes to the position and rotation of a rigidbody, and patch to e.g. Knob Out nodes.
