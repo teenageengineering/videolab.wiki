@@ -16,7 +16,9 @@ Now instead of Unity driving the animation for you, use the Normalized Time inle
 
 This patch assumes your animation is designed to play back over 1 beat of music. If this is not the case you need to scale the input accordingly - e.g. an animation that should play over 4 beats needs to be driven 1/4 as fast.
 
-The step method relies only on MIDI clock to drive animation, therefore it works with any clock enabled MIDI sequencer. Also it can handle tempo changes without drift. Since MIDI clock has finite resolution in time, you will notice choppy animations at very low tempo.
+The step method relies only on MIDI clock to drive animation, therefore it works with any clock enabled MIDI sequencer. Also it can handle tempo changes without drift. Since MIDI clock has finite resolution in time, you will notice choppy animations at very low tempo. 
+
+Please note that stepping animations will not work in the OP-Z app over bluetooth.
 
 ### Speed modulation
 
