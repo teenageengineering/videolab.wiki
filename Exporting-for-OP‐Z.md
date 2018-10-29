@@ -5,7 +5,7 @@ The OP-Z companion app for iOS will provide convenient access to videolab conten
 Read more about the [OP-Z](https://www.teenageengineering.com/products/op-z).
 
 ### Compatibilty
-Currently you need to use Unity 5.x to develop content for OP-Z. Multiple versions of Unity can co-exist on your system - on mac you need to rename any existing "Unity" application folders before installing an additional version. Grab the latest version under Unity 5.x [here](https://unity3d.com/get-unity/download/archive).
+Currently you need to use Unity 5.6.6 to develop content for OP-Z. Multiple versions of Unity can co-exist on your system - on mac you need to rename any existing "Unity" application folders before installing an additional version. Grab the latest version under Unity 5.6.6 [here](https://unity3d.com/get-unity/download/archive).
 
 Content exported for OP-Z can rely only on scripts included in videolab. If you want to add functionality to videolab feel free to fork the repo (see [Contributing to videolab](https://github.com/teenageengineering/videolab/wiki/Contributing-to-videolab)).
 
