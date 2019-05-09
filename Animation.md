@@ -6,7 +6,7 @@ Use the Animator Out node to control the Animator via Klak. In order to play bac
 
 ### Stepping
 
-_Please note that stepping animations will not work in the OP-Z app over bluetooth._
+_Please note that stepping animations currently don't work in the OP-Z app over bluetooth._
 
 In order for animation stepping to work you first need to set the Speed of your Animator State to 0.
 
