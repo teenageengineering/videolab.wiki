@@ -39,9 +39,11 @@ This node responds to messages exclusive to videolab. Currently, only the OP-Z a
 
 ### MIDI source selection
 
-You can limit a Knob Input, Note Input, Sequencer Input or Videolab Input node to a specific MIDI device. Create a Midi Source object by right-clicking in the Hierarchy and selecting MIDI Jack > MIDI Source.
+You can limit a Knob Input, Note Input, Sequencer Input or Videolab Input node to a specific MIDI device. Create a Midi Source object by right-clicking in the Hierarchy and selecting MIDI Jack > MIDI Source. Assign the MIDI source object to any relevant MIDI input Klak nodes.
 
 Select the device you want from the Endpoint dropdown in the MIDI Source inspector. There are some additional settings that might come in handy.
+
+**Note** that you only need a MIDI source object if you want to limit MIDI input nodes to a specific MIDI device.
 
 ### Virtual MIDI on Mac
 
