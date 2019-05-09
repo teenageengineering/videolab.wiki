@@ -10,6 +10,8 @@ This node sends MIDI Note On and Note Off messages. Note that the Note Out expec
 
 ### MIDI destination selection
 
-You can limit a Knob Out, Note Out or Sequencer Out node to a specific MIDI device. Create a Midi Destination object by right-clicking in the Hierarchy and selecting MIDI Jack > MIDI Destination.
+You can limit a Knob Out, Note Out or Sequencer Out node to a specific MIDI device. Create a Midi Destination object by right-clicking in the Hierarchy and selecting MIDI Jack > MIDI Destination. Assign the MIDI destination object to any relevant MIDI out Klak nodes.
 
 Select the device you want from the Endpoint dropdown in the MIDI Destination inspector. There are some additional settings that might come in handy.
+
+_Note that you only need a MIDI source object if you want to limit MIDI input nodes to a specific MIDI device._
