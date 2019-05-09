@@ -43,7 +43,7 @@ You can limit a Knob Input, Note Input, Sequencer Input or Videolab Input node t
 
 Select the device you want from the Endpoint dropdown in the MIDI Source inspector. There are some additional settings that might come in handy.
 
-**Note** that you only need a MIDI source object if you want to limit MIDI input nodes to a specific MIDI device.
+_Note that you only need a MIDI source object if you want to limit MIDI input nodes to a specific MIDI device._
 
 ### Virtual MIDI on Mac
 
