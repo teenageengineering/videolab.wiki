@@ -14,4 +14,4 @@ You can limit a Knob Out, Note Out or Sequencer Out node to a specific MIDI devi
 
 Select the device you want from the Endpoint dropdown in the MIDI Destination inspector. There are some additional settings that might come in handy.
 
-_Note that you only need a MIDI source object if you want to limit MIDI input nodes to a specific MIDI device._
+_Note that you only need a MIDI Destination object if you want to limit MIDI out nodes to a specific MIDI device._
