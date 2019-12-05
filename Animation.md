@@ -24,6 +24,8 @@ The step method relies only on MIDI clock to drive animation, therefore it works
 
 Some MIDI sequencers transmit their current tempo as a CC message. There is also a videolab sysex message for sending current tempo, you can track this value with the Videolab Input node.
 
+_Please note that OP-Z tempo is not transmitted outside of the app, but there is a debug slider in the Videolab Input node inspector during playback._
+
 Tempo is rated at beats per minute, BPM. We recommend you design your animations to have 1 unity of time correspond to 1 beat of music. Then divide the tempo by 60 using a FloatFilter node to get a compatible value.
 
 Once you have a speed rating you can route this to the Speed inlet on your Animator Out node. In order for speed modulation to work you first need to set the Speed of your Animator State to 1.
