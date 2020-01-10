@@ -9,6 +9,7 @@ Different versions of the OP-Z app require videopaks built with different versio
 
 - OP-Z app 1.0.x require videopaks built with Unity 5.6.x
 - OP-Z app 1.1.x require videopaks built with Unity 18.2.x
+- OP-Z app 1.2.x require videopaks built with Unity 18.4.x (18.2.x paks seem to work OK, ymmv)
 
 Multiple versions of Unity can co-exist on your system - on mac you need to rename any existing "Unity" application folders before installing an additional version. Find all Unity versions [here](https://unity3d.com/get-unity/download/archive). Make sure you check the boxes for iOS and Mac build support in the Download Assistant.
 
