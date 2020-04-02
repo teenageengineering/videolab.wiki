@@ -32,6 +32,7 @@ Now click File Sharing and select OP-Z in the list of apps. Drag the videopaks f
 ### Importing videopaks in OP-Z app for Mac
 Place your videopaks in ~/Library/Application\ Support/com.teenageengineering.te012.osx/videopaks
 
+### Importing videopaks in OP-Z app for Android
 Place your videopaks in /storage/emulated/0/Android/data/com.teenageengineering.te012/files
 or wherever the device vendor places [app files](https://developer.android.com/reference/android/content/Context#getExternalFilesDir(java.lang.String)).
 
