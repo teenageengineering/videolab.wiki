@@ -9,9 +9,9 @@ Different versions of the OP-Z app require videopaks built with different versio
 
 - OP-Z app 1.0.x require videopaks built with Unity 5.6.x
 - OP-Z app 1.1.x require videopaks built with Unity 18.2.x
-- OP-Z app 1.2.x require videopaks built with Unity 18.4.x (18.2.x paks seem to work OK, ymmv). Also note that currently you need to set Graphics API to OpenGLES2 in your project before building videopaks (this was not necessary with Unity 2018.2). The next version of OP-Z will use Metal.
+- OP-Z app 1.2.x require videopaks built with Unity 18.4.x (18.2.x paks seem to work OK, ymmv). Also note that currently you need to set Graphics API to OpenGLES2 for iOS & Android, and OpenGLCore for MacOS in your project before building videopaks (this was not necessary with Unity 2018.2).
 
-Multiple versions of Unity can co-exist on your system - on mac you need to rename any existing "Unity" application folders before installing an additional version. Find all Unity versions [here](https://unity3d.com/get-unity/download/archive). Make sure you check the boxes for iOS and Mac build support in the Download Assistant.
+Multiple versions of Unity can co-exist on your system - on mac you need to rename any existing "Unity" application folders before installing an additional version, or use Unity Hub. Find all Unity versions [here](https://unity3d.com/get-unity/download/archive). Make sure you check the build support boxes for iOS, Android (and Mac if you're on Windows).
 
 Content exported for OP-Z can rely only on scripts included in videolab. If you want to add functionality to videolab feel free to fork the repo (see [Contributing to videolab](https://github.com/teenageengineering/videolab/wiki/Contributing-to-videolab)).
 
@@ -25,9 +25,15 @@ First you need to set an asset bundle name to the scene you want to export. You 
 Then click Build Videopaks in the Assets menu and select output directory in the dialog that comes up.
 
 ### Importing videopaks in OP-Z app for iOS
-Open iTunes on your computer. Connect your iOS device and click the minuscule button next to the Music dropdown in the top left.
+Open iTunes on your computer. Connect your iOS device and click the minuscule button next to the Music dropdown in the top left. This stuff is in Finder on MacOS Catalina.
 
 Now click File Sharing and select OP-Z in the list of apps. Drag the videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
+
+### Importing videopaks in OP-Z app for Mac
+Place your videopaks in ~/Library/Application\ Support/com.teenageengineering.te012.osx/videopaks
+
+Place your videopaks in /storage/emulated/0/Android/data/com.teenageengineering.te012/files
+or wherever the device vendor places [app files](https://developer.android.com/reference/android/content/Context#getExternalFilesDir(java.lang.String)).
 
 ### Loading your videopak in OP-Z app
 Visit Motion from the main menu (tap screen icon in bottom right corner to access the menu). When you are in Motion, tap the name of the current videopak to open a browser.
