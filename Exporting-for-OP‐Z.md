@@ -30,10 +30,12 @@ Open iTunes on your computer. Connect your iOS device and click the minuscule bu
 Now click File Sharing and select OP-Z in the list of apps. Drag the videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
 
 ### Importing videopaks in OP-Z app for Mac
-Place your videopaks in `~/Library/Application\ Support/com.teenageengineering.te012.osx/videopaks`
+Place your videopaks in 
+> ~/Library/Application\ Support/com.teenageengineering.te012.osx/videopaks
 
 ### Importing videopaks in OP-Z app for Android
-Place your videopaks in `/storage/emulated/0/Android/data/com.teenageengineering.te012/files`
+Place your videopaks in 
+> /storage/emulated/0/Android/data/com.teenageengineering.te012/files
 or wherever the device vendor places [app files](https://developer.android.com/reference/android/content/Context#getExternalFilesDir(java.lang.String)).
 
 ### Loading your videopak in OP-Z app
