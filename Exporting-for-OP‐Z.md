@@ -9,7 +9,9 @@ Different versions of the OP-Z app require videopaks built with different versio
 
 - OP-Z app 1.0.x require videopaks built with Unity 5.6.x
 - OP-Z app 1.1.x require videopaks built with Unity 18.2.x
-- OP-Z app 1.2.x require videopaks built with Unity 18.4.x (18.2.x paks seem to work OK, ymmv). Also note that currently you need to set Graphics API to OpenGLES2 for iOS & Android, and OpenGLCore for MacOS in your project before building videopaks (this was not necessary with Unity 2018.2).
+- OP-Z app 1.2.x require videopaks built with Unity 18.4.x (18.2.x paks seem to work OK, ymmv). 
+Also note that currently you need to set Graphics API to OpenGLES2 for iOS & Android, and OpenGLCore for MacOS in your project before building videopaks (this was not necessary with Unity 2018.2).
+Apparently 2018.4.18 is not working for some reason, use 2018.4.12 to be safe.
 
 Multiple versions of Unity can co-exist on your system - on mac you need to rename any existing "Unity" application folders before installing an additional version, or use Unity Hub. Find all Unity versions [here](https://unity3d.com/get-unity/download/archive). Make sure you check the build support boxes for iOS, Android (and Mac if you're on Windows).
 
