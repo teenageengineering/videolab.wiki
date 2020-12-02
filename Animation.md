@@ -26,7 +26,7 @@ Some MIDI sequencers transmit their current tempo as a CC message. There is also
 
 _Please note that OP-Z tempo is not transmitted outside of the app, but there is a debug slider in the Videolab Input node inspector during editor playback._
 
-Tempo is rated at beats per minute, BPM. We recommend you design your animations to have 1 unity of time correspond to 1 beat of music. Then divide the tempo by 60 using a FloatFilter node to get a compatible value.
+Tempo is rated at beats per minute, BPM. We recommend you design your animations to have 1 unit of time correspond to 1 beat of music. Then divide the tempo by 60 using a FloatFilter node to get a compatible value.
 
 Once you have a speed rating you can route this to the Speed inlet on your Animator Out node. In order for speed modulation to work you first need to set the Speed of your Animator State to 1.
 
