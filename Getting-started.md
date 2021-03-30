@@ -6,7 +6,7 @@
 
 3. Import [videolab](https://github.com/teenageengineering/videolab/releases) package. 
 
-4. Make sure _Project Settings > Player > Other Settings > Configuration > Scripting Runtime Version_ is **.NET 3.5 equivalent**
+4. Make sure _Project Settings > Player > Other Settings > Configuration > Scripting Runtime Version_ is **.NET 4.x equivalent**
 
 If you want the very latest version, clone the repo and drag drop everything from /Assets into your project.
 
