@@ -1,6 +1,6 @@
 ### Installation
 
-1. [Install Unity 2018.4.29](https://unity3d.com/get-unity/download/archive). Personal edition is fine for desktop usage.
+1. [Download and install Unity 2018.4.29](https://unity3d.com/get-unity/download/archive). Personal edition is fine for desktop usage.
 
 2. Start a new Unity project.
 
@@ -8,7 +8,7 @@
 
 4. Make sure _Project Settings > Player > Other Settings > Configuration > Scripting Runtime Version_ is **.NET 4.x equivalent**
 
-If you want the very latest version, clone the repo and drag drop everything from /Assets into your project.
+If you want the very latest videolab version, clone the repo and drag drop everything from /Assets into your project.
 
 _Note that you need the .meta files too, make sure they are copied._
 
