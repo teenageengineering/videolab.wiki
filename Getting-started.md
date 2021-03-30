@@ -1,6 +1,6 @@
 ### Installation
 
-1. [Install Unity](https://store.unity.com/?_ga=2.257924685.737622187.1510141210-127545671.1505811529). Personal edition is fine for desktop usage.
+1. [Install Unity 2018.4.29](https://unity3d.com/get-unity/download/archive). Personal edition is fine for desktop usage.
 
 2. Start a new Unity project.
 
