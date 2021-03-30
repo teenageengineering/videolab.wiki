@@ -22,7 +22,9 @@ First you need to set an asset bundle name to the scene you want to export. You 
 
 [![Asset Bundle Name](images/asset-bundle-name.png)](https://raw.githubusercontent.com/wiki/teenageengineering/videolab/images/asset-bundle-name.png)
 
-Then click Build Videopaks in the Assets menu and select output directory in the dialog that comes up.
+Then click Build Videopaks in the Assets menu to bring up the build window.
+
+Select the asset bundle you wish to build. Set a name, author and icon (optional), this determines how your Videopak will be listed in the app. Then press build and select the output file name in the dialog that comes up.
 
 ### Importing videopaks in OP-Z app for iOS
 Open iTunes on your computer. Connect your iOS device and click the minuscule button next to the Music dropdown in the top left. This stuff is in Finder on MacOS Catalina.
