@@ -28,7 +28,7 @@ Select the asset bundle you wish to build. Set a name, author and icon (optional
 
 ### Importing videopaks in OP-Z app
 
-since v1.1.3: The new zpak format makes it a lot easier to import videopaks. The file format is associated with the app on iOS and Android, meaning that you can just click it to open it with the OP-Z app and it will get automatically installed. On Mac, there's an Import button next to where you select you videopaks. Use this to import the zpak files. 
+since v1.1.3: The new zpak format makes it a lot easier to import videopaks. The file format is associated with the app on iOS and Android, meaning that you can just click it to open it with the OP-Z app and it will get automatically installed. On Mac, there's an Import button next to where you select you videopaks. Use this to install the zpak files. 
 
 Below follows the old way of importing, which still works.
 
