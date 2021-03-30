@@ -4,9 +4,11 @@
 
 2. Start a new Unity project.
 
-3. Import [videolab](https://github.com/teenageengineering/videolab/releases) package. 
+3. Import [videolab](https://github.com/teenageengineering/videolab/releases) package. Do so either via Assets > Import Package > Custom Package or drag and drop the unity package file into the project explorer.
 
 4. Make sure _Project Settings > Player > Other Settings > Configuration > Scripting Runtime Version_ is **.NET 4.x equivalent**
+
+5. Make sure Project Settings > Player > Graphics API is set to OpenGLCore for Mac and to OpenGLES2 for iOS & Android. You may have to uncheck the Auto Graphics API option to be able to set this.
 
 If you want the very latest videolab version, clone the repo and drag drop everything from /Assets into your project.
 
