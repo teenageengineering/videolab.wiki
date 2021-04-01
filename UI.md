@@ -1,0 +1,1 @@
+Adding a UI elements to your videopak is possible. However, currently, there are problems with screen space canvases. Therefor, your canvas should have it's render mode set to world space.
