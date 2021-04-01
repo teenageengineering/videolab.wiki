@@ -12,6 +12,7 @@
   * [Bezier shapes](https://github.com/teenageengineering/videolab/wiki/Bezier-shapes)
   * [Webcam manager](https://github.com/teenageengineering/videolab/wiki/Webcam-manager)
   * [Shadertoy](https://github.com/teenageengineering/videolab/wiki/Shadertoy)
+  * [UI](https://github.com/teenageengineering/videolab/wiki/UI)
 
 * Controlling a synth
   * [MIDI output](https://github.com/teenageengineering/videolab/wiki/MIDI-output)
