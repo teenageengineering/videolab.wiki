@@ -25,28 +25,3 @@ First you need to set an asset bundle name to the scene you want to export. You 
 Then click Build Videopaks in the Assets menu to bring up the build window.
 
 Select the asset bundle you wish to build. Set a name, author and icon (optional), this determines how your Videopak will be listed in the app. Then press build and select the output file name in the dialog that comes up.
-
-### Importing videopaks in OP-Z app
-
-since v1.1.3: The new zpak format makes it a lot easier to import videopaks. The file format is associated with the app on iOS and Android, meaning that you can just click it to open it with the OP-Z app and it will get automatically installed. On Mac, there's an Import button next to where you select you videopaks. Use this to install the zpak files. 
-
-Below follows the old way of importing, which still works.
-
-### Importing videopaks in OP-Z app for iOS
-
-Open iTunes on your computer. Connect your iOS device and click the minuscule button next to the Music dropdown in the top left. This stuff is in Finder on MacOS Catalina.
-
-Now click File Sharing and select OP-Z in the list of apps. Drag the videopaks folder onto your computer and edit the contents there before dropping it back into the root of OP-Z Documents in iTunes.
-
-### Importing videopaks in OP-Z app for Mac
-Place your videopaks in 
-> ~/Library/Application\ Support/com.teenageengineering.te012.osx/videopaks
-
-### Importing videopaks in OP-Z app for Android
-Place your videopaks in 
-> /storage/emulated/0/Android/data/com.teenageengineering.te012/files
-
-or wherever the device vendor places [app files](https://developer.android.com/reference/android/content/Context#getExternalFilesDir(java.lang.String)).
-
-### Loading your videopak in OP-Z app
-Visit Motion from the main menu (tap screen icon in bottom right corner to access the menu). When you are in Motion, tap the name of the current videopak to open a browser.
