@@ -25,3 +25,6 @@ First you need to set an asset bundle name to the scene you want to export. You 
 Then click Build Videopaks in the Assets menu to bring up the build window.
 
 Select the asset bundle you wish to build. Set a name, author and icon (optional), this determines how your Videopak will be listed in the app. Then press build and select the output file name in the dialog that comes up.
+
+![export](https://user-images.githubusercontent.com/4208142/113427999-50094000-93d6-11eb-8224-8f081a4ec202.png)
+
