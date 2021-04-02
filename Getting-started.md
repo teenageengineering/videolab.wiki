@@ -8,7 +8,7 @@
 
 4. Make sure _Project Settings > Player > Other Settings > Configuration > Scripting Runtime Version_ is **.NET 4.x equivalent**
 
-5. Make sure _Project Settings > Player > Graphics API_ is set to OpenGLCore for Mac and to OpenGLES2 for iOS & Android. You may have to uncheck the Auto Graphics API option to be able to set this.
+5. Make sure _Project Settings > Player > Graphics API_ is set to OpenGLCore for Mac, Metal for iOS and OpenGLES2 for Android. You may have to uncheck the Auto Graphics API option to be able to set this.
 
 If you want the very latest videolab version, clone the repo and drag drop everything from /Assets into your project.
 
