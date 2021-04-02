@@ -7,8 +7,9 @@ The OP-Z iOS app can open zpak files and automatically install them. This gives 
 - Use Dropbox/Google Drive or any other cloud storage. Browse to the file on you iOS and choose to open with "OP-Z".
 
 ### Installing videopaks - OSX
-1. Go to 'Motion' and click the status bar to bring up the videopak selector.
-2. Use the import button to import a zpak file from your local hard drive.
+1. Go to 'Motion' from the main menu (tap screen icon in bottom right corner to access the menu).
+2. Tap the current videopak name on the status bar to bring up the videopak browser.
+3. Use the import button to import a zpak file from your local hard drive.
 
 ### Installing videopaks - Android
 The OP-Z Android app can open zpak files and automatically install them. This gives you a wide range of ways to install your paks. Here are a few examples:
@@ -16,12 +17,15 @@ The OP-Z Android app can open zpak files and automatically install them. This gi
 - Use Dropbox/Google Drive or any other cloud storage. Browse to the file on you iOS and choose to open with "OP-Z".
 
 ## Loading your videopak in OP-Z app
-Visit Motion from the main menu (tap screen icon in bottom right corner to access the menu). When you are in Motion, tap the name of the current videopak to open a browser.
+1. Go to 'Motion' from the main menu (tap screen icon in bottom right corner to access the menu).
+2. Tap the current videopak name on the status bar to bring up the videopak browser.
+3. Tap the videopak you wish to load.
 
 ## Uninstalling videopaks
-1. Go to 'Motion' and click the status bar to bring up the videopak selector.
-2. Press and hold the videopak you wish to remove, hold for 2 seconds.
-3. Click 'yes' when prompted to remove the videopak.
+1. Go to 'Motion' from the main menu (tap screen icon in bottom right corner to access the menu).
+2. Tap the current videopak name on the status bar to bring up the videopak browser.
+3. Tap and hold the videopak you wish to remove, hold for 2 seconds.
+4. Choose 'yes' when prompted to remove the videopak.
 
 
 ## Old install instruction (prior to videolab-1.1.3)
