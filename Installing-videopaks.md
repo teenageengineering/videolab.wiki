@@ -1,3 +1,5 @@
+Install instruction since videolab 1.1.3:
+
 ## Installing videopaks - iOS
 The OP-Z iOS app can open zpak files and automatically install them. This gives you a wide range of ways to install your paks. Here are a few examples:
 - Airdrop from your computer to your iOS device. You will be prompted to open the file using "OP-Z".
