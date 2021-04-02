@@ -20,7 +20,7 @@
   * [Automation](https://github.com/teenageengineering/videolab/wiki/Automation)
   * [Simulation](https://github.com/teenageengineering/videolab/wiki/Simulation)
 
-* [Exporting Videopaks](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)
+* [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)
 
 * [Installing Videopaks](https://github.com/teenageengineering/videolab/wiki/Installing-videopaks)
 
