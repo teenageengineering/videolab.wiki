@@ -22,6 +22,8 @@
 
 * [Exporting for OP-Z](https://github.com/teenageengineering/videolab/wiki/Exporting-for-OP%E2%80%90Z)
 
+* [Importing Videopaks](https://github.com/teenageengineering/videolab/wiki/Importing-videopaks)
+
 * [Contributing to videolab](https://github.com/teenageengineering/videolab/wiki/Contributing-to-videolab)
 
 * [Additional resources](https://github.com/teenageengineering/videolab/wiki/Additional-resources)
